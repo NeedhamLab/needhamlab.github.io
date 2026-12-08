@@ -168,26 +168,26 @@ header[data-big] {
 }
 
 // Needham Lab header styling
-header[data-dark="false"] {
-  background-color: #eaf2f5;
+header.background {
+  background: #eaf2f5;
   border-bottom: 3px solid #138486;
 }
 
-header[data-dark="false"] .title {
+header .title {
   color: #193d59;
   font-weight: 600;
 }
 
-header[data-dark="false"] .subtitle {
+header .subtitle {
   color: #32788f;
   opacity: 1;
   font-weight: 400;
 }
 
-header[data-dark="false"] nav > a {
+header nav > a {
   color: #193d59;
 }
 
-header[data-dark="false"] nav > a:hover {
+header nav > a:hover {
   color: #138486;
 }
