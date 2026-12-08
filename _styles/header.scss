@@ -3,7 +3,7 @@
 
 $logo-big: 110px;
 $logo: 50px;
-$big-padding: 40px;
+$big-padding: 25px;
 $collapse: 700px;
 $sticky: true;
 
@@ -190,4 +190,11 @@ header nav > a {
 
 header nav > a:hover {
   color: #138486;
+}
+header[data-big] {
+  gap: 12px;
+}
+
+header[data-big] .title {
+  font-size: 36px;
 }
