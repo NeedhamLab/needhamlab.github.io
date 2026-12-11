@@ -14,7 +14,7 @@ We build and develop optical microcavity technologies that detect single unlabel
 {%
   include button.html
   link="research"
-  text="See our publications"
+  text="Explore our research"
   icon="fa-solid fa-arrow-right"
   flip=true
   style="bare"
@@ -36,8 +36,8 @@ We develop single-molecule microscopy technologies and methods to read out the p
 
 {%
   include button.html
-  link="projects"
-  text="Browse our projects"
+  link="publications"
+  text="See our publications"
   icon="fa-solid fa-arrow-right"
   flip=true
   style="bare"
@@ -48,7 +48,7 @@ We develop single-molecule microscopy technologies and methods to read out the p
 {%
   include feature.html
   image="images/paint-microscopy.gif"
-  link="projects"
+  link="research"
   title="Single-molecule properties"
   flip=true
   text=text
@@ -60,7 +60,7 @@ We are a new group and we are recruiting! We will be looking for a PhD student a
 
 {%
   include button.html
-  link="contact"
+  link="join-us"
   text="Get in touch"
   icon="fa-solid fa-arrow-right"
   flip=true
@@ -72,7 +72,7 @@ We are a new group and we are recruiting! We will be looking for a PhD student a
 {%
   include feature.html
   image="images/join-us.gif"
-  link="contact"
+  link="join-us"
   title="Join us"
   text=text
 %}
