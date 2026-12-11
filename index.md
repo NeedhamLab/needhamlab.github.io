@@ -1,17 +1,15 @@
 ---
 ---
 
-# Single-molecule science & Technology
+# Single-molecule science & technology
 
 The Needham Lab is an interdisciplinary research group based in the Department of Chemistry at the University of Warwick. We develop new, optical single-molecule tools and technologies to study exciting problems around molecular heterogeneity. We aim to be highly collaborative and pioneer technological developments hand-in-hand with the applications that need them.
 
 {% include section.html %}
 
-## Highlights
-
 {% capture text %}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+We build and develop optical microcavity technologies that detect single unlabelled biomolecules as they move freely in solution and profile their size and dynamics. Then we create new methods to put them to work on questions that existing tools can't answer.
 
 {%
   include button.html
@@ -26,15 +24,15 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include feature.html
-  image="images/photo.jpg"
+  image="images/cavity-detection.gif"
   link="research"
-  title="Our Research"
+  title="Single-molecule dynamics"
   text=text
 %}
 
 {% capture text %}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+We develop single-molecule microscopy technologies and methods to read out the properties of individual biomolecules, such as their local environment and structural order. Measuring molecules one at a time reveals the hidden diversity that is averaged away with ensemble measurements.
 
 {%
   include button.html
@@ -49,22 +47,21 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include feature.html
-  image="images/photo.jpg"
+  image="images/paint-microscopy.gif"
   link="projects"
-  title="Our Projects"
+  title="Single-molecule properties"
   flip=true
-  style="bare"
   text=text
 %}
 
 {% capture text %}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+We are a new group and we are recruiting! We will be looking for a PhD student and a postdoctoral researcher to join us in 2027. If you are excited by building new instruments and applying them to answer cool questions, please get in touch.
 
 {%
   include button.html
-  link="team"
-  text="Meet our team"
+  link="contact"
+  text="Get in touch"
   icon="fa-solid fa-arrow-right"
   flip=true
   style="bare"
@@ -74,8 +71,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include feature.html
-  image="images/photo.jpg"
-  link="team"
-  title="Our Team"
+  image="images/join-us.gif"
+  link="contact"
+  title="Join us"
   text=text
 %}
