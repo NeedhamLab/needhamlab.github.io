@@ -18,18 +18,18 @@ $wrap: 800px;
 }
 
 .citation-image {
-  position: relative;
-  width: $thumb-size;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   flex-shrink: 0;
-  // box-shadow: var(--shadow);
+  padding: 20px 0 20px 30px;
 }
 
 .citation-image img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .citation-text {
@@ -97,8 +97,7 @@ $wrap: 800px;
     flex-direction: column;
   }
 
-  .citation-image {
-    width: unset;
-    height: $thumb-size;
+  . .citation-image {
+    padding: 20px 0 0 0;
   }
 }
