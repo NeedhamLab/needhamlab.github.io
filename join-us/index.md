@@ -1,5 +1,5 @@
 ---
-title: Contact
+title: Join us
 nav:
   order: 4
   tooltip: Vacancies and how to get in touch
