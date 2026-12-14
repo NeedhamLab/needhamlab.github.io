@@ -63,7 +63,7 @@
   orcid: 0000-0002-8139-5862
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2024.07.18.604091
+- id: doi:10.1364/optica.534148
   title: 'Vortex light field microscopy: 3D spectral single-molecule imaging with
     a twist'
   authors:
@@ -76,9 +76,9 @@
   - Ruby Peters
   - Steven F. Lee
   - "Kevin O\u2019Holleran"
-  publisher: openRxiv
-  date: '2024-07-22'
-  link: https://doi.org/hcw7vq
+  publisher: Optica
+  date: '2024-11-01'
+  link: https://doi.org/g9tbw7
   orcid: 0000-0002-8139-5862
   plugin: orcid.py
   file: orcid.yaml
@@ -425,3 +425,21 @@
   orcid: 0000-0002-8139-5862
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.1364/OPTICA.534148
+  title: 'Vortex light field microscopy: 3D spectral single-molecule imaging with
+    a twist'
+  authors:
+  - Boya Zhang
+  - Sam Daly
+  - Chengxi Zhu
+  - Martin O. Lenz
+  - Lucien E. Weiss
+  - Lisa-Maria Needham
+  - Ruby Peters
+  - Steven F. Lee
+  - "Kevin O\u2019Holleran"
+  publisher: Optica
+  date: '2024-11-01'
+  link: https://doi.org/g9tbw7
+  plugin: sources.py
+  file: sources.yaml
