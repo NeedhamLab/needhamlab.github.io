@@ -111,6 +111,7 @@
   plugin: sources.py
   file: sources.yaml
   group: featured
+  image: images/nature-cavity.jpg
   description: The first label-free method to detect and profile single, unlabelled
     biomolecules as they diffuse freely in solution, using an optical microcavity.
 - id: doi:10.1038/s41594-023-01095-4
