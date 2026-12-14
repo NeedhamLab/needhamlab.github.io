@@ -80,8 +80,8 @@
   date: '2024-11-01'
   link: https://doi.org/g9tbw7
   orcid: 0000-0002-8139-5862
-  plugin: orcid.py
-  file: orcid.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1038/s41586-024-07370-8
   title: Label-free detection and profiling of individual solution-phase molecules
   authors:
@@ -402,8 +402,8 @@
   orcid: 0000-0002-8139-5862
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2023.02.07.527479
-  title: 'POLCAM: Instant molecular orientation microscopy for the life sciences'
+- id: doi:10.1038/s41592-024-02382-8
+  title: 'POLCAM: instant molecular orientation microscopy for the life sciences'
   authors:
   - Ezra Bruggeman
   - Oumeng Zhang
@@ -420,27 +420,8 @@
   - Matthew D. Lew
   - "Kevin O\u2019Holleran"
   - Steven F. Lee
-  publisher: openRxiv
-  date: '2023-02-08'
-  link: https://doi.org/hcw7v5
-  orcid: 0000-0002-8139-5862
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1364/OPTICA.534148
-  title: 'Vortex light field microscopy: 3D spectral single-molecule imaging with
-    a twist'
-  authors:
-  - Boya Zhang
-  - Sam Daly
-  - Chengxi Zhu
-  - Martin O. Lenz
-  - Lucien E. Weiss
-  - Lisa-Maria Needham
-  - Ruby Peters
-  - Steven F. Lee
-  - "Kevin O\u2019Holleran"
-  publisher: Optica
-  date: '2024-11-01'
-  link: https://doi.org/g9tbw7
+  publisher: Nature Methods
+  date: '2024-10-01'
+  link: https://doi.org/g7gpxs
   plugin: sources.py
   file: sources.yaml
