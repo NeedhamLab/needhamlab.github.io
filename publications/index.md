@@ -7,11 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-book" %}Publications
 
-Here are a list of our publications.
-
-{% include section.html %}
-
-## All
+Here are a list of our publications prior to joining the University of Warwick.
 
 {% include search-box.html %}
 
