@@ -14,7 +14,10 @@
   remove: true
 - id: doi:10.1101/2024.07.18.604091
   remove: true
-- id: doi:10.1364/OPTICA.534148
+- id: doi:10.1364/optica.534148
+- id: doi:10.1101/2023.02.07.527479
+  remove: true
+- id: doi:10.1038/s41592-024-02382-8
 
 # publisher correction and conference discussion entries
 - id: doi:10.1038/s41594-023-01179-1
