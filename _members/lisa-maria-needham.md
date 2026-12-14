@@ -10,8 +10,8 @@ aliases:
   - Lisa-Maria Needham
 links:
   email: lisa-maria.needham@warwick.ac.uk
-  orcid: https://orcid.org/0000-0002-8139-5862
-  google-scholar: https://scholar.google.co.uk/citations?user=hGDmblcAAAAJ&hl=en
+  orcid: 0000-0002-8139-5862
+  google-scholar: hGDmblcAAAAJ
   github: NeedhamLab
 ---
 
