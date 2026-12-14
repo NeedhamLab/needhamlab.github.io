@@ -19,4 +19,4 @@ These are Lisa-Maria's publications from before the Needham Lab was founded at W
 
 {% include search-info.html %}
 
-{% include list.html data="citations" component="citation" style="rich" %}
+{% include list.html data="citations" component="citation" %}
