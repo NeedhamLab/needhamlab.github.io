@@ -5,7 +5,6 @@
 
 The Needham Lab is an interdisciplinary research group based in the Department of Chemistry at the University of Warwick. We develop new, optical single-molecule tools and technologies to study exciting problems around molecular heterogeneity. We aim to be highly collaborative and pioneer technological developments hand-in-hand with the applications that need them.
 
-{% include section.html %}
 
 {% capture text %}
 
