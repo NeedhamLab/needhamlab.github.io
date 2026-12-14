@@ -10,12 +10,10 @@ proofer: false
 
 # site social media and other links
 links:
-  email: contact@NeedhamLab.com
-  orcid: 0000-0001-8713-9213
-  google-scholar: ETJoidYAAAAJ
+  email: lisa-maria.needham@warwick.ac.uk
+  orcid: 0000-0002-8139-5862
+  google-scholar: hGDmblcAAAAJ
   github: NeedhamLab
-  twitter: NeedhamLab
-  youtube: NeedhamLab
 
 ### jekyll settings
 
