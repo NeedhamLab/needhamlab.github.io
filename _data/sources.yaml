@@ -1,5 +1,6 @@
 - id: doi:10.1038/s41586-024-07370-8
   group: featured
+  image: images/nature-cavity.jpg
   description: The first label-free method to detect and profile single, unlabelled biomolecules as they diffuse freely in solution, using an optical microcavity.
 
 # preprints that are now published (keep the published version)
