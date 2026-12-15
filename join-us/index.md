@@ -9,7 +9,6 @@ nav:
 
 We are an interdisciplinary group, and we value enthusiasm, curiosity and a willingness to learn new skills as much as any specific experience on your CV. We welcome applicants from all backgrounds, including those returning from a career break, and we support flexible working.
 
-
 {%
   include button.html
   type="email"
@@ -24,48 +23,24 @@ We are an interdisciplinary group, and we value enthusiasm, curiosity and a will
   link="https://maps.app.goo.gl/WLdpzNBhAyYkiYey7"
 %}
 
-{% include section.html %}
+## Graduate students
 
-{% capture col1 %}
+We have a 4-year PhD studentship funded by the Royal Society, covering fees at the home rate and a stipend, and open to applicants eligible for home fees.
 
-{%
-  include figure.html
-  image="images/photo.jpg"
-  caption="Lorem ipsum"
-%}
+<div class="advert">
+  <div class="advert-title">New optical single-molecule tools to understand protein aggregation in Parkinson's disease</div>
+  <div class="advert-meta">4-year Royal Society studentship (home fee status) · starts October 2027 · deadline 28 February 2027</div>
+  <p>You will develop label-free optical microcavities and single-molecule fingerprinting microscopy, then use them to follow α-synuclein aggregation and uncover the molecular mechanisms of Parkinson's disease.</p>
+</div>
 
-{% endcapture %}
+Please [get in touch](mailto:lisa-maria.needham@warwick.ac.uk) if you have any questions.
 
-{% capture col2 %}
+## Postdoctoral researchers
 
-{%
-  include figure.html
-  image="images/photo.jpg"
-  caption="Lorem ipsum"
-%}
+We will soon be advertising a 3-year postdoctoral research position funded by the Royal Society. Check back here for details, or [get in touch](mailto:lisa-maria.needham@warwick.ac.uk) for an informal chat.
 
-{% endcapture %}
+We are also very happy to support applications for independent postdoctoral fellowships, such as Marie Skłodowska-Curie, Royal Society Newton International, Leverhulme Early Career or 1851 Research Fellowships, and to develop project ideas together. Please [get in touch](mailto:lisa-maria.needham@warwick.ac.uk) if you'd like to do a postdoc in the lab.
 
-{% include cols.html col1=col1 col2=col2 %}
+## Masters and summer projects
 
-{% include section.html dark=true %}
-
-{% capture col1 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% capture col2 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% capture col3 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% include cols.html col1=col1 col2=col2 col3=col3 %}
+We welcome Masters and summer students. Warwick undergraduates can apply for funding through the Undergraduate Research Support Scheme (URSS), and external summer studentships are available from organisations such as the Royal Society of Chemistry and the Biochemical Society. Please [get in touch](mailto:lisa-maria.needham@warwick.ac.uk) if you're interested.
