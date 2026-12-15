@@ -1,0 +1,26 @@
+.advert {
+  margin: 30px 0;
+  padding: 20px 25px;
+  border: solid 1px var(--light-gray);
+  border-left: solid 4px var(--primary);
+  border-radius: 6px;
+  background: var(--background);
+}
+
+.advert-title {
+  font-size: var(--large);
+  font-weight: var(--bold);
+  line-height: var(--compact);
+}
+
+.advert-meta {
+  margin: 8px 0 12px 0;
+  color: var(--gray);
+  line-height: var(--compact);
+}
+
+.advert p {
+  margin: 0;
+}
+
+/*# sourceMappingURL=advert.css.map */
