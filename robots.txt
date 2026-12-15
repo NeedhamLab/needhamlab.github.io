@@ -1,1 +1,1 @@
-Sitemap: https://needhamlab.github.io/sitemap.xml
+Sitemap: http://needhamlab.ci/sitemap.xml
