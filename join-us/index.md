@@ -12,7 +12,7 @@ We are an interdisciplinary group, and we value enthusiasm, curiosity and a will
 {%
   include button.html
   type="email"
-  text="lisa-maria.needham@warwick.ac.uk"
+  text="Email"
   link="lisa-maria.needham@warwick.ac.uk"
 %}
 
