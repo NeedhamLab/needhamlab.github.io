@@ -31,7 +31,7 @@ We build and develop optical microcavity technologies that detect single unlabel
 
 {% capture text %}
 
-We develop single-molecule microscopy technologies and methods to read out the properties of individual biomolecules, such as their local environment and structural order. Measuring molecules one at a time reveals the hidden diversity that is averaged away with ensemble measurements.
+We develop single-molecule microscopy approaches to read out the properties of individual biomolecules, such as their local environment and structural order. Measuring molecules one at a time reveals the hidden diversity that is averaged away with ensemble measurements.
 
 {%
   include button.html
@@ -55,7 +55,7 @@ We develop single-molecule microscopy technologies and methods to read out the p
 
 {% capture text %}
 
-We are a new group and we are recruiting! We will be looking for a PhD student and a postdoctoral researcher to join us in 2027. If you are excited by building new instruments and applying them to answer cool questions, please get in touch.
+We are a new group and we are recruiting! We will be looking for a PhD student and a postdoctoral researcher to join us in 2027. If you are excited by building new instruments and applying them to answer interesting questions, please get in touch.
 
 {%
   include button.html
