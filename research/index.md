@@ -9,7 +9,7 @@ nav:
 
 We are excited about developing new single-molecule tools to explore molecular heterogeneity, which we believe are best developed hand-in-hand with the applications they are built for. We are highly collaborative, and enjoy finding new ways for our instruments to benefit research across disciplines.
 
-{% include figure.html image="images/research-overview.png" width="80%" %}
+{% include figure.html image="images/research-overview.png" width="65%" %}
 
 ## There is no perfect single-molecule method…
 
