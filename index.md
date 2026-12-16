@@ -3,7 +3,7 @@
 
 # Single-molecule technology for molecular heterogeneity
 
-The Needham Lab is an interdisciplinary research group based in the Department of Chemistry at the University of Warwick. We develop new, optical single-molecule tools and technologies to study exciting problems around molecular heterogeneity. We aim to be highly collaborative and pioneer technological developments hand-in-hand with the applications that need them.
+The Needham Lab is an interdisciplinary research group based in the Department of Chemistry at the University of Warwick. We build new optical tools to measure molecules one at a time to understand underlying heterogeneity. We aim to be highly collaborative and pioneer technological developments hand-in-hand with the applications that need them.
 
 
 {% capture text %}
@@ -55,7 +55,7 @@ We develop single-molecule microscopy approaches to read out the properties of i
 
 {% capture text %}
 
-We are a new group and we are recruiting! We will be looking for a PhD student and a postdoctoral researcher to join us in 2027. If you are excited by building new instruments and applying them to answer interesting questions, please get in touch.
+We are a new group and we are recruiting! A funded PhD studentship is open now, starting October 2027, and we will soon advertise a postdoctoral position.
 
 {%
   include button.html
