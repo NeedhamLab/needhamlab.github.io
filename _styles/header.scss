@@ -224,3 +224,32 @@ header[data-big] .title {
     gap: 4px;
   }
 }
+// compact header on phones (all pages except the homepage)
+@media (max-width: 700px) {
+  header:not([data-big]) {
+    padding: 12px 15px;
+    gap: 10px;
+  }
+
+  header:not([data-big]) .logo {
+    height: 56px;
+    flex-shrink: 0;
+  }
+
+  header:not([data-big]) .title-text {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  header:not([data-big]) .title {
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  header:not([data-big]) .subtitle {
+    font-size: 13px;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+}
