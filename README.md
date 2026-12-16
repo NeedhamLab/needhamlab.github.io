@@ -5,6 +5,6 @@
 
   # NeedhamLab's Website
 
-  Visit **[needhamlab.co.uk](http://needhamlab.co.uk)** 🚀
+  Visit **[needhamlab.co.uk](https://needhamlab.co.uk)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
