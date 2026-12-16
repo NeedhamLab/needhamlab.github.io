@@ -5,6 +5,7 @@
   border-left: solid 4px var(--primary);
   border-radius: 6px;
   background: var(--background);
+  text-align: left;
 }
 
 .advert-title {
