@@ -87,7 +87,7 @@ nav {
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 20px;
   font-family: var(--heading);
   font-size: var(--large);
 }
