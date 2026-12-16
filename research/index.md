@@ -9,13 +9,13 @@ nav:
 
 We are excited about developing new single-molecule tools to explore molecular heterogeneity, which we believe are best developed hand-in-hand with the applications they are built for. We are highly collaborative, and enjoy finding new ways for our instruments to benefit research across disciplines.
 
-{% include figure.html image="images/research-overview.png" width="65%" %}
+{% include figure.html image="images/research-overview.png" width="75%" %}
 
 ## There is no perfect single-molecule method…
 
 In an ideal world, a single method would tell us everything we need to know about a sample. No such method exists, so building a complete picture usually means combining several tools. Yet one experiment can often reveal far more than expected. By combining optical techniques, dye photophysics and imaging modalities, we design multiparametric experiments that measure many properties of each molecule at once.
 
-{% include figure.html image="images/ideal-single-molecule-method.png" width="400px" %}
+{% include figure.html image="images/ideal-single-molecule-method.png" width="650px" %}
 
 We are working towards an ideal single-molecule toolkit in two ways.
 
@@ -41,7 +41,7 @@ We are now working on:
 
 ## Optical fingerprinting with multiparametric single-molecule fluorescence microscopy
 
-{% include figure.html image="images/fingerprinting-imaging.png" width="100%" %}
+{% include figure.html image="images/fingerprinting-imaging.png" width="130%" %}
 
 A single-molecule fluorescence imaging experiment holds far more information than just a position and a brightness. We use PAINT-style single-molecule imaging, in which fluorescent probes bind transiently and repeatedly to their target. Our probes are environment-sensitive, so each binding event reports on the local surroundings it samples, such as hydrophobicity and structural order, while differences in where probes prefer to bind add a further layer of contrast. Together, these readouts can build a detailed physicochemical fingerprint of each structure, and collaborations with theorists help us link those fingerprints back to molecular structure.
 
