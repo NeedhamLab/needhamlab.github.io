@@ -101,7 +101,8 @@ nav {
   flex-wrap: wrap;
   gap: 20px;
   font-family: var(--heading);
-  font-size: var(--large);
+  font-size: 1.0rem;
+  text-transform: uppercase;
 }
 
 nav > a {
