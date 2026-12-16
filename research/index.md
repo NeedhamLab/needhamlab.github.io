@@ -27,7 +27,7 @@ Our optical microcavities are formed between the mirrored tips of two optical fi
 
 Each transit produces a signal with both a height and a duration, so every molecule gives a two-dimensional profile. With this approach we detected single molecules as small as a 1.2 kDa peptide, showed that transit time scales with protein radius, and resolved two DNA structures of identical mass that differ only in shape ([Needham et al., *Nature* 2024](https://doi.org/10.1038/s41586-024-07370-8)).
 
-Our goal now is to turn these signals into quantitative measurements of molecular properties, such as size, shape, polarizability and dynamics and to apply them to complex mixtures.
+Our goal now is to turn these signals into quantitative measurements of molecular properties, such as size, shape, polarizability and dynamics, and to apply them to complex mixtures.
 
 We are now working on:
 
@@ -49,7 +49,7 @@ A single-molecule fluorescence imaging experiment holds far more information tha
 
 We are particularly interested in applying our toolkit to the molecular mechanisms that underlie protein aggregation in neurodegenerative diseases such as Parkinson's disease, Alzheimer's disease and the wider family of tauopathies.
 
-## Current Collaborators
+## Current collaborators
 
 - [Dr Emily Lane-Hill](https://warwick.ac.uk/fac/sci/lifesci/people/elane-hill) (Warwick)
 - [Dr Joseph Beckwith](https://warwick.ac.uk/fac/sci/chemistry/staff/joebeckwith/) (Warwick)
