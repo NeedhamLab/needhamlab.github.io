@@ -199,3 +199,28 @@ header[data-big] {
 header[data-big] .title {
   font-size: 36px;
 }
+
+// smaller homepage header on phones
+@media (max-width: 700px) {
+  header[data-big] {
+    padding: 15px 20px;
+    gap: 8px;
+  }
+
+  header[data-big] .logo {
+    height: 60px;
+  }
+
+  header[data-big] .title {
+    font-size: 26px;
+  }
+
+  header[data-big] .subtitle {
+    font-size: 1rem;
+  }
+
+  header[data-big] nav {
+    font-size: 0.95rem;
+    gap: 4px;
+  }
+}
